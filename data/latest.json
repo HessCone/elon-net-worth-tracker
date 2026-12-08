@@ -1,7 +1,7 @@
 {
   "name": "Elon Musk",
-  "checked_at": "2026-12-08T13:10:44Z",
-  "as_of": "2026-12-08T13:10:02Z",
+  "checked_at": "2026-12-08T14:58:41Z",
+  "as_of": "2026-12-08T14:55:02Z",
   "source": {
     "id": "forbes-profile",
     "name": "Forbes Real-Time Billionaires",
@@ -11,8 +11,8 @@
     "fallback": false
   },
   "rank": 1,
-  "worth_usd": 822593852000,
-  "forbes_previous_worth_usd": 858913351596,
+  "worth_usd": 831089979000,
+  "forbes_previous_worth_usd": 822593851652,
   "holdings": [
     {
       "company": "Space Exploration Technologies Corp.",
@@ -20,9 +20,9 @@
       "exchange": "NASDAQ",
       "kind": "shares",
       "shares": 4766475230,
-      "price_usd": 128.2,
+      "price_usd": 130.745,
       "exercise_price_usd": null,
-      "value_usd": 611062124486
+      "value_usd": 623192803946
     },
     {
       "company": "Tesla",
@@ -30,9 +30,9 @@
       "exchange": "NASDAQ",
       "kind": "shares",
       "shares": 395620252,
-      "price_usd": 368.12,
+      "price_usd": 356.6815,
       "exercise_price_usd": null,
-      "value_usd": 145635727166
+      "value_usd": 141110424914
     },
     {
       "company": "Space Exploration Technologies Corp.",
@@ -40,9 +40,9 @@
       "exchange": "NASDAQ",
       "kind": "options",
       "shares": 350000000,
-      "price_usd": 128.2,
+      "price_usd": 130.745,
       "exercise_price_usd": 8.4,
-      "value_usd": 41930000000
+      "value_usd": 42820750000
     }
   ],
   "private_assets_usd": 23966000000,
