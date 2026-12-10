@@ -1,7 +1,7 @@
 {
   "name": "Elon Musk",
-  "checked_at": "2026-12-10T11:39:09Z",
-  "as_of": "2026-12-10T11:35:02Z",
+  "checked_at": "2026-12-10T13:39:08Z",
+  "as_of": "2026-12-10T13:33:43Z",
   "source": {
     "id": "forbes-profile",
     "name": "Forbes Real-Time Billionaires",
@@ -12,7 +12,7 @@
   },
   "rank": 1,
   "worth_usd": 865076633000,
-  "forbes_previous_worth_usd": 856672421358,
+  "forbes_previous_worth_usd": 865076632588,
   "holdings": [
     {
       "company": "Space Exploration Technologies Corp.",
