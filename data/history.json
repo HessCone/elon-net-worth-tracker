@@ -3925,5 +3925,19 @@
     "source": "forbes-profile",
     "seeded": false,
     "rounded": false
+  },
+  {
+    "t": "2026-12-12T01:00:02Z",
+    "worth_usd": 899825000000,
+    "source": "forbes-wealth-history",
+    "seeded": true,
+    "rounded": true
+  },
+  {
+    "t": "2026-12-12T01:22:08Z",
+    "worth_usd": 899825678000,
+    "source": "forbes-profile",
+    "seeded": false,
+    "rounded": false
   }
 ]
