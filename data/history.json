@@ -3939,5 +3939,12 @@
     "source": "forbes-profile",
     "seeded": false,
     "rounded": false
+  },
+  {
+    "t": "2026-12-12T03:22:56Z",
+    "worth_usd": 899825678000,
+    "source": "forbes-profile",
+    "seeded": false,
+    "rounded": false
   }
 ]
