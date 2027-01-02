@@ -7313,5 +7313,54 @@
     "source": "forbes-profile",
     "seeded": false,
     "rounded": false
+  },
+  {
+    "t": "2027-01-02T03:00:02Z",
+    "worth_usd": 953225000000,
+    "source": "forbes-wealth-history",
+    "seeded": true,
+    "rounded": true
+  },
+  {
+    "t": "2027-01-02T04:00:02Z",
+    "worth_usd": 953225000000,
+    "source": "forbes-wealth-history",
+    "seeded": true,
+    "rounded": true
+  },
+  {
+    "t": "2027-01-02T05:00:02Z",
+    "worth_usd": 953225000000,
+    "source": "forbes-wealth-history",
+    "seeded": true,
+    "rounded": true
+  },
+  {
+    "t": "2027-01-02T06:00:02Z",
+    "worth_usd": 953225000000,
+    "source": "forbes-wealth-history",
+    "seeded": true,
+    "rounded": true
+  },
+  {
+    "t": "2027-01-02T07:00:02Z",
+    "worth_usd": 953225000000,
+    "source": "forbes-wealth-history",
+    "seeded": true,
+    "rounded": true
+  },
+  {
+    "t": "2027-01-02T08:00:02Z",
+    "worth_usd": 953225000000,
+    "source": "forbes-wealth-history",
+    "seeded": true,
+    "rounded": true
+  },
+  {
+    "t": "2027-01-02T08:54:24Z",
+    "worth_usd": 953225332000,
+    "source": "forbes-profile",
+    "seeded": false,
+    "rounded": false
   }
 ]
